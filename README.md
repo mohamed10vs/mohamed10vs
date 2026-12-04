@@ -1,29 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9fb5&height=220&section=header&text=Mohamed%20Morsi&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20%C2%B7%20Web%20Development%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=60" alt="Mohamed Morsi banner">
-</p>
-
-<p align="center">
-  <a href="https://github.com/mohamed10vs"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2C9FB5&center=true&vCenter=true&width=600&lines=Student+interested+in+Python+and+computer+science;Building+full-stack+web+apps+with+React+and+TypeScript;Learning+Cybersecurity" alt="Typing intro"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohamed10vs&style=for-the-badge&label=PROFILE+VIEWS&color=2c9fb5" alt="Profile views">
-</p>
-
----
-
-## About me
-
-- I'm a student interested in Python, web development and computer science.
-- I like building things that work: a command-line calculator for electronics, Arabic web pages, and full-stack web apps.
-- I build with React, TypeScript, Node.js and PostgreSQL, and I write Python for tools and learning.
-- I'm learning Cybersecurity and I'm putting what I learn into notes and presentations for other students.
-
-## Tech stack
-
-<table align="center">
-  <tr>
-    <td><b>Languages</b></td>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,35:8b1a00,70:ff4500,100:ffb000&height=240&section=header&animation=twinkling&text=Mohamed%20Morsi&fontSize=60&fontColor=ffffff&fontAlignY=38&stroke=ff6a00&strokeWidth=1&desc=%F0%9F%94%A5%20Python%20%C2%B7%20Web%20Development%20%C2%B7%20Cybersecurity&descSize=20&descAlignY=60" alt="Mohamed Morsi banner">
 </p>
 
