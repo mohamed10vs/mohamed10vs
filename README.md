@@ -55,11 +55,30 @@
 
 | Project | What it does | Tech |
 | --- | --- | --- |
+| [online-exam-platform](https://github.com/mohamed10vs/online-exam-platform) | Arabic right-to-left online exam platform: students join with an exam code, answer in the browser and see a reviewed result; teachers manage exams, students, support chats and reports. TypeScript monorepo with 304 tests. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| [nexbyte-website](https://github.com/mohamed10vs/nexbyte-website) | Multi-page Arabic static website for a web agency: services, about, clients and contact pages with a project cost calculator. | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | [digital-systems-calculator](https://github.com/mohamed10vs/digital-systems-calculator) | Command-line calculator for electronics and digital systems: Ohm's Law (V, I, R), series and parallel resistance, decimal to binary/hex conversion, and LED resistor values. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [cybersecurity-for-students](https://github.com/mohamed10vs/cybersecurity-for-students) | Presentation that explains hacking and cybersecurity basics for students. | ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white) |
 | [app-download-page](https://github.com/mohamed10vs/app-download-page) | Arabic right-to-left landing page with an app download button, built as a single static page with the Cairo font. | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
 
 ## Project deep-dives
+
+### online-exam-platform
+
+An Arabic, right-to-left exam platform built as a TypeScript monorepo (React 19 + Vite front end, Express 5 API, PostgreSQL through Drizzle ORM).
+
+- Students join with an exam code and phone number, answer in the browser, and get an instant result with a per-question review.
+- Teachers get an admin panel: exams and questions, live monitor, analytics, student management, support inbox and audit log.
+- Security: JWT with rotating refresh tokens, bcrypt, helmet, rate limiting, input sanitising.
+- OpenAPI contract with generated hooks, 304 Vitest tests, Dockerfile and Render config.
+
+[View the repo](https://github.com/mohamed10vs/online-exam-platform)
+
+### nexbyte-website
+
+A multi-page static website in Arabic (HTML, CSS, vanilla JavaScript): home, services, about, clients and contact pages, a project cost calculator and a contact form. Contact details are placeholders in `js/config.js`.
+
+[View the repo](https://github.com/mohamed10vs/nexbyte-website)
 
 ### digital-systems-calculator
 
@@ -86,8 +105,6 @@ Built with HTML and CSS. [View the repo](https://github.com/mohamed10vs/app-down
 
 ## Highlights from private work
 
-- **Online exam platform (Arabic):** React and TypeScript front end, Express API on Node.js, PostgreSQL through Drizzle ORM, JWT login with refresh-token rotation, Dockerfile and cloud deployment config.
-- **Business website:** multi-page static site in HTML, CSS and JavaScript with a project cost calculator and a contact form.
 - **Small web tools:** single-page HTML, CSS and JavaScript apps, such as a neon-style elapsed time counter.
 
 ## What's next
