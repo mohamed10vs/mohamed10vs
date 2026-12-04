@@ -133,9 +133,6 @@ Built with HTML and CSS. [View the repo](https://github.com/mohamed10vs/app-down
 <p align="center">
   <img src="https://ghchart.rshah.org/ff4500/mohamed10vs" alt="Contribution chart">
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed10vs&bg_color=0d1117&color=ff8c00&line=ff4500&point=ffffff&area=true&area_color=ff4500&hide_border=true&title_color=ff8c00" alt="Activity graph">
-</p>
 
 ## Connect
 
