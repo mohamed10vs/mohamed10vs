@@ -24,10 +24,9 @@
 - Cybersecurity
 - Python
 
-## GitHub stats
+## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamed10vs&show_icons=true&hide_border=true" alt="GitHub stats">
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=mohamed10vs&hide_border=true" alt="GitHub streak">
 </p>
 
