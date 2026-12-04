@@ -129,9 +129,6 @@ Built with HTML and CSS. [View the repo](https://github.com/mohamed10vs/app-down
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mohamed10vs&layout=compact&hide_border=true" alt="Top languages" height="200">
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=mohamed10vs&show_icons=true&hide_border=true" alt="GitHub stats" height="170">
-</p>
-<p align="center">
   <img src="https://ghchart.rshah.org/2c9fb5/mohamed10vs" alt="Contribution chart">
 </p>
 
