@@ -109,17 +109,13 @@ Built with HTML and CSS. [View the repo](https://github.com/mohamed10vs/app-down
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohamed10vs&theme=default" alt="Most used languages" height="200">
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed10vs&layout=compact&hide_border=true" alt="Top languages (readme-stats)" height="200">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mohamed10vs&layout=compact&hide_border=true" alt="Top languages (fast mirror)" height="200">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mohamed10vs&layout=compact&hide_border=true" alt="Top languages" height="200">
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed10vs&hide_border=true&area=true&color=2c9fb5&line=2c9fb5&point=0f2027" alt="Contribution graph">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=mohamed10vs&show_icons=true&hide_border=true" alt="GitHub stats" height="170">
 </p>
-
-## Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohamed10vs&theme=flat&no-frame=true&margin-w=10" alt="GitHub trophies">
+  <img src="https://ghchart.rshah.org/2c9fb5/mohamed10vs" alt="Contribution chart">
 </p>
 
 ## Connect
