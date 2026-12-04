@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9fb5&height=220&section=header&text=Mohamed%20Morsi&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20%C2%B7%20Web%20Development%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=60" alt="Mohamed Morsi banner">
+  <img src="https://raw.githubusercontent.com/mohamed10vs/mohamed10vs/main/assets/header.svg" alt="Mohamed Morsi banner" width="860">
 </p>
 
 <p align="center">
@@ -10,7 +10,9 @@
   <img src="https://komarev.com/ghpvc/?username=mohamed10vs&style=for-the-badge&label=PROFILE+VIEWS&color=2c9fb5" alt="Profile views">
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mohamed10vs/mohamed10vs/main/assets/divider.svg" alt="divider" width="860">
+</p>
 
 ## About me
 
@@ -137,5 +139,5 @@ Built with HTML and CSS. [View the repo](https://github.com/mohamed10vs/app-down
 [github.com/mohamed10vs](https://github.com/mohamed10vs)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c9fb5,100:0f2027&height=100&section=footer" alt="footer">
+  <img src="https://raw.githubusercontent.com/mohamed10vs/mohamed10vs/main/assets/footer.svg" alt="footer" width="860">
 </p>
