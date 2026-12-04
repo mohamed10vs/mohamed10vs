@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9fb5&height=200&section=header&text=Mohamed%20Morsi&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Python%20%C2%B7%20Web%20Development%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=60" alt="Mohamed Morsi banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9fb5&height=220&section=header&text=Mohamed%20Morsi&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20%C2%B7%20Web%20Development%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=60" alt="Mohamed Morsi banner">
 </p>
 
 <p align="center">
@@ -9,6 +9,15 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohamed10vs&style=for-the-badge&label=PROFILE+VIEWS&color=2c9fb5" alt="Profile views">
 </p>
+
+---
+
+## About me
+
+- I'm a student interested in Python, web development and computer science.
+- I like building things that work: a command-line calculator for electronics, Arabic web pages, and full-stack web apps.
+- I build with React, TypeScript, Node.js and PostgreSQL, and I write Python for tools and learning.
+- I'm learning Cybersecurity and I'm putting what I learn into notes and presentations for other students.
 
 ## Tech stack
 
@@ -35,6 +44,13 @@
   </tr>
 </table>
 
+## Skills
+
+| Level | Skills |
+| --- | --- |
+| **Building with** (used in real projects) | Python, HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, PostgreSQL, Drizzle ORM, Tailwind CSS, Vite, Docker |
+| **Learning now** | Cybersecurity, Python |
+
 ## Featured projects
 
 | Project | What it does | Tech |
@@ -43,16 +59,42 @@
 | [cybersecurity-for-students](https://github.com/mohamed10vs/cybersecurity-for-students) | Presentation that explains hacking and cybersecurity basics for students. | ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white) |
 | [app-download-page](https://github.com/mohamed10vs/app-download-page) | Arabic right-to-left landing page with an app download button, built as a single static page with the Cairo font. | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
 
+## Project deep-dives
+
+### digital-systems-calculator
+
+A terminal tool for electronics students. A menu runs six functions in one script (`main.py`, about 80 lines, no external libraries):
+
+- Ohm's Law: solve for voltage, current or resistance.
+- Series and parallel resistance totals.
+- Decimal to binary and hex conversion.
+- LED series resistor value.
+
+Built with Python. [View the repo](https://github.com/mohamed10vs/digital-systems-calculator)
+
+### cybersecurity-for-students
+
+A PowerPoint presentation, "What is Hacking (Cyber Security for Students)", written to explain the basics of hacking and cybersecurity to other students. It is part of how I study the subject.
+
+Format: PowerPoint (.pptx). [View the repo](https://github.com/mohamed10vs/cybersecurity-for-students)
+
+### app-download-page
+
+A single-file landing page for an app download, in Arabic with right-to-left layout. The design uses CSS variables for a cream and plum colour scheme and the Cairo font from Google Fonts. It has no JavaScript (about 166 lines).
+
+Built with HTML and CSS. [View the repo](https://github.com/mohamed10vs/app-download-page)
+
 ## Highlights from private work
 
 - **Online exam platform (Arabic):** React and TypeScript front end, Express API on Node.js, PostgreSQL through Drizzle ORM, JWT login with refresh-token rotation, Dockerfile and cloud deployment config.
 - **Business website:** multi-page static site in HTML, CSS and JavaScript with a project cost calculator and a contact form.
 - **Small web tools:** single-page HTML, CSS and JavaScript apps, such as a neon-style elapsed time counter.
 
-## Currently learning
+## What's next
 
-- Cybersecurity
-- Python
+- [ ] Keep learning Cybersecurity
+- [ ] Keep learning and writing Python
+- [ ] Share more of my projects here as public repos
 
 ## GitHub activity
 
@@ -61,6 +103,23 @@
 </p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamed10vs&theme=default" alt="GitHub profile summary">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed10vs&theme=default" alt="Repos per language" height="200">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohamed10vs&theme=default" alt="Most used languages" height="200">
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed10vs&layout=compact&hide_border=true" alt="Top languages (readme-stats)" height="200">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mohamed10vs&layout=compact&hide_border=true" alt="Top languages (fast mirror)" height="200">
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed10vs&hide_border=true&area=true&color=2c9fb5&line=2c9fb5&point=0f2027" alt="Contribution graph">
+</p>
+
+## Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mohamed10vs&theme=flat&no-frame=true&margin-w=10" alt="GitHub trophies">
 </p>
 
 ## Connect
